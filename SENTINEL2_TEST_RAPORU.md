@@ -180,3 +180,5 @@ Sistem kullanıma hazır! SentinelHub API anahtarları ve PostgreSQL kurulumu il
 
 
 
+
+

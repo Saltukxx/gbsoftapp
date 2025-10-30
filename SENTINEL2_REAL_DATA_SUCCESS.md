@@ -181,3 +181,5 @@ Sistem artık gerçek Sentinel-2 uydu verilerini çekiyor ve analiz ediyor:
 
 
 
+
+

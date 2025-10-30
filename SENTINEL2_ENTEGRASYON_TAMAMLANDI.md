@@ -273,3 +273,5 @@ GBSoft Akıllı Yönetim Platformu artık **coğrafi zekâya sahip, çevresel ve
 
 
 
+
+
