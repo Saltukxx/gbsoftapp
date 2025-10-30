@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "plate": "25 SF 952",
+    "brand": "MITSUBISHI",
+    "category": "ÇİFT KABİN KAMYONET",
+    "year": "2013",
+    "model": "L 200",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 2,
+    "plate": "25 LH 230",
+    "brand": "NİSSAN NAVARA",
+    "category": "ÇİFT KABİN KAMYONET",
+    "year": "2010",
+    "model": "NAVARA 4*4",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 3,
+    "plate": "HİDROSTATİK YOL SÜPÜRME ARACI",
+    "brand": "KADEME AGA 2000",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2019",
+    "model": "İŞ MAKİNASI",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 4,
+    "plate": "HİDROSTATİK YOL SÜPÜRME ARACI",
+    "brand": "KADEME AGA 2000",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2019",
+    "model": "İŞ MAKİNASI",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 5,
+    "plate": "RAVO SÜPÜRGE",
+    "brand": "RAVO",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2011",
+    "model": "İŞ MAKİNASI",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 6,
+    "plate": "RAVO SÜPÜRGE 2",
+    "brand": "RAVO",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2011",
+    "model": "İŞ MAKİNASI",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 7,
+    "plate": "25 FK 104",
+    "brand": "MERCEDES BENZ",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2004",
+    "model": "KAMYON KARGO 2114",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 8,
+    "plate": "25 FC 298",
+    "brand": "MERCEDES BENZ",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2002",
+    "model": "CEKİCİ ATEGO 1517",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 9,
+    "plate": "25 ADS 566",
+    "brand": "FORD KARGO 1826",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2016",
+    "model": null,
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 10,
+    "plate": "25 DG 108",
+    "brand": "FORD KARGO 1826",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2015",
+    "model": "C.K.K.1",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 11,
+    "plate": "25 DG 220",
+    "brand": "FORD KARGO 1826",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2015",
+    "model": "C.K.K.1",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 12,
+    "plate": "25 DG 221",
+    "brand": "FORD KARGO 1826",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2015",
+    "model": "C.K.K.1",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 13,
+    "plate": "25 DG 225",
+    "brand": "FORD KARGO 1826",
+    "category": "SÜPÜRGE /KARKÜREME ARACI",
+    "year": "2015",
+    "model": "C.K.K.1",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 14,
+    "plate": "25 FT 694",
+    "brand": "BMC PROFESYONEL",
+    "category": "KAMYON (ARAZÖZ)",
+    "year": "2006",
+    "model": "PRO 624",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 15,
+    "plate": "25 FT 695",
+    "brand": "BMC PROFESYONEL",
+    "category": "KAMYON (ARAZÖZ)",
+    "year": "2006",
+    "model": "PRO 624",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 16,
+    "plate": "25 FT 696",
+    "brand": "BMC PROFESYONEL",
+    "category": "KAMYON (ARAZÖZ)",
+    "year": "2006",
+    "model": "PRO 624",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 17,
+    "plate": "25 EB 075",
+    "brand": "IVECO",
+    "category": "KAMYON (ARAZÖZ)",
+    "year": "2019",
+    "model": "IG190EL2CA",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 18,
+    "plate": "25 FT 697",
+    "brand": "BMC PROFESYONEL",
+    "category": "KAMYON AÇIK KASA",
+    "year": "2006",
+    "model": "PRO 624",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 19,
+    "plate": "25 EB 050",
+    "brand": "IVECO",
+    "category": "KAMYON",
+    "year": "2019",
+    "model": "IG190EL2CA",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 20,
+    "plate": "25 EY 687",
+    "brand": "MERCEDES BENZ",
+    "category": "KAMYON",
+    "year": null,
+    "model": null,
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 21,
+    "plate": "25 ED 686",
+    "brand": "FORD KARGO",
+    "category": "KAMYON",
+    "year": "2015",
+    "model": "SIKIŞTIRMALI ÇÖP KAMYONU",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 22,
+    "plate": "25 EB 049",
+    "brand": "IVECO",
+    "category": "KAMYONET",
+    "year": "2019",
+    "model": "IS35CI2AA",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 23,
+    "plate": "25 EB 065",
+    "brand": "IVECO",
+    "category": "KAMYONET",
+    "year": "2019",
+    "model": "IS35CI2AA",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 24,
+    "plate": "25 EB 037",
+    "brand": "IVECO",
+    "category": "KAMYONET",
+    "year": "2019",
+    "model": "IS35CI2AA",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 25,
+    "plate": "25 EB 047",
+    "brand": "IVECO",
+    "category": "KAMYONET",
+    "year": "2019",
+    "model": "IS35CI2AA",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 26,
+    "plate": "25 EB 085",
+    "brand": "IVECO",
+    "category": "KAMYONET",
+    "year": "2019",
+    "model": "IS35CI2AA",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 27,
+    "plate": "25 EB 086",
+    "brand": "IVECO",
+    "category": "KAMYONET",
+    "year": "2019",
+    "model": "IS35CI2AA",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 28,
+    "plate": "MST",
+    "brand": "KAZICI YÜKLEYİCİ",
+    "category": "BÜYÜK KEPÇE",
+    "year": "2024",
+    "model": "M644S",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 29,
+    "plate": "VOLVO",
+    "brand": "VOLVO L20",
+    "category": "KÜÇÜK KEPÇE",
+    "year": "2014",
+    "model": "İŞ MAKİNASI",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 30,
+    "plate": "25 EC 763",
+    "brand": "ISUZU",
+    "category": "OTOBÜS",
+    "year": null,
+    "model": "TURBO",
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 31,
+    "plate": "25 AED 027",
+    "brand": "FORD KARGO",
+    "category": "SÜPÜRGE",
+    "year": "2025",
+    "model": null,
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 32,
+    "plate": "25 AER 843",
+    "brand": "FORD KARGO",
+    "category": "SÜPÜRGE",
+    "year": "2025",
+    "model": null,
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 33,
+    "plate": "LODER",
+    "brand": "4640 GEHL",
+    "category": "MİNİ LODER",
+    "year": null,
+    "model": null,
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": "DİZEL"
+  },
+  {
+    "id": 34,
+    "plate": "SOKAK SÜPÜRME ARACI",
+    "brand": "FİL",
+    "category": "AKÜLÜ",
+    "year": null,
+    "model": null,
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": null
+  },
+  {
+    "id": 35,
+    "plate": "SOKAK SÜPÜRME ARACI",
+    "brand": "FİL",
+    "category": "AKÜLÜ",
+    "year": null,
+    "model": null,
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": null
+  },
+  {
+    "id": 36,
+    "plate": "SOKAK SÜPÜRME ARACI",
+    "brand": "FİL",
+    "category": "AKÜLÜ",
+    "year": null,
+    "model": null,
+    "usageLocation": "TEMİZLİK İŞLERİ ŞUBE MÜDÜRLÜĞÜ",
+    "fuelType": null
+  }
+]

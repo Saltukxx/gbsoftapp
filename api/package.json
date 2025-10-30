@@ -1,0 +1,24 @@
+{
+  "name": "ebbapp-api",
+  "version": "1.0.0",
+  "description": "REST API for Erzurum Temizlik worker management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node -r ts-node/register/transpile-only src/index.ts",
+    "start:postgresql": "node -r ts-node/register/transpile-only src/index-postgresql.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@types/pg": "^8.15.5",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.13",
+    "pdfkit": "^0.15.0",
+    "pg": "^8.16.3",
+    "sqlite3": "^5.1.7",
+    "ws": "^8.17.0"
+  }
+}

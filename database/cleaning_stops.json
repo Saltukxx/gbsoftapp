@@ -1,0 +1,107 @@
+{
+  "depot": {
+    "id": "depot-central",
+    "name": "Büyükşehir Temizlik Garajı",
+    "lat": 39.90585,
+    "lng": 41.26645,
+    "priority": "depot"
+  },
+  "stops": [
+    {
+      "id": "aziziye-meydan",
+      "name": "Aziziye Meydanı",
+      "lat": 39.9074,
+      "lng": 41.2706,
+      "priority": "high",
+      "window": "05:30-07:30"
+    },
+    {
+      "id": "cumhuriyet-caddesi",
+      "name": "Cumhuriyet Caddesi",
+      "lat": 39.9101,
+      "lng": 41.2799,
+      "priority": "medium",
+      "window": "06:00-08:00"
+    },
+    {
+      "id": "kazim-karabekir",
+      "name": "Kazım Karabekir Caddesi",
+      "lat": 39.9032,
+      "lng": 41.2843,
+      "priority": "high",
+      "window": "04:45-06:30"
+    },
+    {
+      "id": "yakutiye-medrese",
+      "name": "Yakutiye Medresesi Çevresi",
+      "lat": 39.9086,
+      "lng": 41.2765,
+      "priority": "high",
+      "window": "05:15-06:45"
+    },
+    {
+      "id": "gazi-bulvari",
+      "name": "Gazi Bulvarı",
+      "lat": 39.9079,
+      "lng": 41.2622,
+      "priority": "medium",
+      "window": "06:30-09:00"
+    },
+    {
+      "id": "palandoken-merkez",
+      "name": "Palandöken Merkez",
+      "lat": 39.8845,
+      "lng": 41.2701,
+      "priority": "low",
+      "window": "09:00-11:30"
+    },
+    {
+      "id": "dadaskent",
+      "name": "Dadaşkent Meydanı",
+      "lat": 39.9069,
+      "lng": 41.2198,
+      "priority": "low",
+      "window": "11:30-14:00"
+    },
+    {
+      "id": "sehir-hastanesi",
+      "name": "Şehir Hastanesi Çevresi",
+      "lat": 39.933,
+      "lng": 41.2481,
+      "priority": "medium",
+      "window": "07:30-09:30"
+    },
+    {
+      "id": "istasyon-caddesi",
+      "name": "İstasyon Caddesi",
+      "lat": 39.9047,
+      "lng": 41.2554,
+      "priority": "medium",
+      "window": "06:45-08:15"
+    },
+    {
+      "id": "universite-kavsagi",
+      "name": "Üniversite Kavşağı",
+      "lat": 39.9115,
+      "lng": 41.2338,
+      "priority": "low",
+      "window": "10:00-12:00"
+    },
+    {
+      "id": "guzelyurt-mahallesi",
+      "name": "Güzelyurt Mahallesi",
+      "lat": 39.923,
+      "lng": 41.2604,
+      "priority": "medium",
+      "window": "08:30-10:30"
+    },
+    {
+      "id": "terminal-caddesi",
+      "name": "Terminal Caddesi",
+      "lat": 39.9336,
+      "lng": 41.2649,
+      "priority": "low",
+      "window": "12:00-14:30"
+    }
+  ]
+}

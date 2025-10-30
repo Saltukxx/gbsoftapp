@@ -1,0 +1,33 @@
+{
+  "name": "erzurum-akilli-temizlik-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^11.0.17",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@react-google-maps/api": "^2.20.2",
+    "recharts": "^2.12.7"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.4.2",
+    "@testing-library/react": "^14.1.2",
+    "@testing-library/user-event": "^14.4.3",
+    "@vitejs/plugin-react": "^4.3.3",
+    "jsdom": "^22.1.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "vite": "^5.4.8",
+    "vitest": "^1.6.0"
+  }
+}
